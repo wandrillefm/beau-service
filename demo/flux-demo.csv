@@ -1,0 +1,17 @@
+aw_product_id,product_name,aw_deep_link,search_price,currency,merchant_name,brand_name,description,merchant_image_url,in_stock
+d1,Coffret 6 assiettes plates filet bleu,https://example.com/?p=1,144.00,EUR,Marchand démo A,Marque démo,Porcelaine émaillée,,1
+d2,Assiette creuse émail réactif,https://example.com/?p=2,24.50,EUR,Marchand démo B,Marque démo,Grès,,1
+d3,Assiette à dessert bord ondulé,https://example.com/?p=3,19.90,EUR,Marchand démo A,Marque démo,Faïence,,1
+d4,Bol à soupe blanc,https://example.com/?p=4,18.00,EUR,Marchand démo B,Marque démo,Bone china,,1
+d5,Service de table 18 pièces blanc,https://example.com/?p=5,329.00,EUR,Marchand démo A,Marque démo,Porcelaine,,1
+d6,Service vaisselle 12 pièces sable,https://example.com/?p=6,189.00,EUR,Marchand démo B,Marque démo,Grès,,1
+d7,Ménagère 24 pièces,https://example.com/?p=7,249.00,EUR,Marchand démo A,Marque démo,Inox 18/10,,1
+d8,Coffret 6 couteaux à steak,https://example.com/?p=8,95.00,EUR,Marchand démo B,Marque démo,Acier inoxydable,,1
+d9,Coffret 6 verres à vin,https://example.com/?p=9,78.00,EUR,Marchand démo A,Marque démo,Cristal,,1
+d10,Carafe à décanter,https://example.com/?p=10,65.00,EUR,Marchand démo B,Marque démo,Verre soufflé,,1
+d11,Tasse et soucoupe liseré or,https://example.com/?p=11,32.00,EUR,Marchand démo A,Marque démo,Porcelaine,,1
+d12,Théière ronde,https://example.com/?p=12,69.00,EUR,Marchand démo B,Marque démo,Grès,,1
+d13,Plat ovale 35 cm,https://example.com/?p=13,59.00,EUR,Marchand démo A,Marque démo,Porcelaine,,1
+d14,Saladier évasé,https://example.com/?p=14,48.00,EUR,Marchand démo B,Marque démo,Grès,,1
+d15,Assiette jetable carton,https://example.com/?p=15,20.00,EUR,Marchand démo B,Marque démo,Doit être exclue,,1
+d16,Assiette premier prix,https://example.com/?p=16,3.00,EUR,Marchand démo B,Marque démo,Doit être exclue,,1

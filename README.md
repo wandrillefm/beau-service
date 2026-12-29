@@ -1,6 +1,6 @@
 # Le Beau Service
 
-Site statique d'affiliation (Awin) sur la vaisselle haut de gamme. Python 3 seul, aucune dépendance.
+Site statique sur la vaisselle haut de gamme : rayons et guides, plus une sélection éditoriale de pièces premium par style (`contenu/styles.json`, photos dans `statique/img/`), fusionnée depuis LeChoixTable le 29 décembre 2026 (plaids et couvertures retirés, hors sujet table). Prêt pour un flux d'affiliation Awin, non branché pour l'instant : aucun lien affilié, aucune commission. Python 3 seul, aucune dépendance.
 
 ## Brancher Awin
 

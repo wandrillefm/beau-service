@@ -36,6 +36,8 @@ def charger(nom):
 
 
 CATS, GUIDES = charger("categories.html"), charger("guides.html")
+_fstyles = ICI / "contenu" / "styles.json"
+STYLES = json.loads(_fstyles.read_text("utf-8")) if _fstyles.exists() else []
 
 
 # --- Dessins ---------------------------------------------------------------
@@ -91,6 +93,7 @@ def page(chemin, titre, desc, corps, fil=(), ld=None, index=True):
     canon = f"{URL}/{chemin}" if URL else ""
     index = index and PROD
     menu = "".join(f'<a href="/{s}/"{" aria-current=page" if chemin == s + "/" else ""}>{escape(c["nom"])}</a>' for s, c in CATS.items())
+    menu += f'<a href="/styles/"{" aria-current=page" if chemin.startswith("styles/") else ""}>Par style</a>'
     menu += f'<a href="/guides/"{" aria-current=page" if chemin == "guides/" else ""}>Guides</a>'
     miettes = ""
     blocs = [ld] if ld else []
@@ -113,7 +116,7 @@ def page(chemin, titre, desc, corps, fil=(), ld=None, index=True):
 {'<div class="demo">Aperçu : les produits affichés sont fictifs, en attendant votre flux Awin.</div>' if DATA["demo"] else ''}
 <header class="site"><div class="large"><a class="logo" href="/">{escape(NOM)}</a><nav class="menu" aria-label="Navigation principale">{menu}</nav></div></header>
 {miettes}<main id="contenu">{corps}</main>
-<footer class="site"><div class="large"><ul><li><a href="/methode/">Notre méthode</a></li><li><a href="/affiliation/">Affiliation</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul>
+<footer class="site"><div class="large"><ul><li><a href="/styles/">Par style</a></li><li><a href="/methode/">Notre méthode</a></li><li><a href="/affiliation/">Affiliation</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul>
 <p>Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission.</p><p>© {date.today().year} {escape(NOM)}</p></div></footer>
 <script src="/main.js" defer></script></body></html>"""
     if chemin == "404.html":
@@ -162,6 +165,21 @@ def liste_guides(slugs):
     return '<ul class="liste-guides">' + "".join(f'<li><a href="/guides/{s}/"><strong>{escape(GUIDES[s]["nom"])}</strong><span>{escape(GUIDES[s]["intro"])}</span></a></li>' for s in slugs) + "</ul>"
 
 
+def carte_style(p):
+    traits = "".join(f"<li>{escape(x)}</li>" for x in p["traits"])
+    return (f'<li class="piece-style"><div class="photo-style"><img src="/{escape(p["image"])}" alt="{escape(p["alt"])}" loading="lazy"></div>'
+            f'<p class="marque-style">{escape(p["marque"])}</p><h3>{escape(p["nom"])}</h3><p>{escape(p["desc"])}</p>'
+            f'<ul class="traits-style">{traits}</ul><p class="fit-style">{escape(p["fit"])}</p>'
+            f'<p class="prix-style">{escape(p["prix"])}</p>'
+            f'<a class="bouton-petit" href="{escape(p["lien"])}" rel="nofollow noopener" target="_blank">Voir chez {escape(p["marchand"])}</a></li>')
+
+
+def liste_styles():
+    return '<ul class="styles-grille">' + "".join(
+        f'<li><a href="/styles/{st["slug"]}/"><span class="style-vignette"><img src="/{escape(st["bandeau"])}" alt="" loading="lazy"></span>'
+        f'<strong>{escape(st["nom"])}</strong><span>{escape(st["accroche"])}</span></a></li>' for st in STYLES) + "</ul>"
+
+
 def simple(chemin, titre, desc, corps):
     page(chemin, titre, desc, f'<div class="large"><div class="chapo"><h1>{escape(titre)}</h1></div><div class="prose">{corps}</div></div><section class="bloc"></section>', fil=[("", "")][:0])
 
@@ -197,7 +215,8 @@ def main():
          f'<section class="hero"><div class="large"><div><h1>De la belle vaisselle, pour tous les jours</h1><p>Assiettes, verres et couverts choisis pour durer, avec des guides pour acheter juste.</p><a class="bouton" href="/assiettes/">Voir les assiettes</a></div>{HERO}</div></section>'
          f'<section class="bloc"><div class="large"><div class="tete"><h2>Que cherchez-vous ?</h2></div><ul class="rayons">{rayons}</ul></div></section>'
          + (f'<section class="bloc froid"><div class="large"><div class="tete"><h2>Dans la sélection</h2></div>{grille(vedettes, "accueil")}</div></section>' if vedettes else "")
-         + f'<section class="bloc"><div class="large"><div class="tete"><h2>Bien choisir, bien entretenir</h2><a href="/guides/">Tous les guides</a></div>{liste_guides(GUIDES)}</div></section>',
+         + (f'<section class="bloc"><div class="large"><div class="tete"><h2>Par style</h2><a href="/styles/">Tous les styles</a></div>{liste_styles()}</div></section>' if STYLES else "")
+         + f'<section class="bloc froid"><div class="large"><div class="tete"><h2>Bien choisir, bien entretenir</h2><a href="/guides/">Tous les guides</a></div>{liste_guides(GUIDES)}</div></section>',
          ld={"@context": "https://schema.org", "@type": "WebSite", "name": NOM, "url": URL + "/", "inLanguage": "fr"} if URL else None)
 
     for s, c in CATS.items():
@@ -207,6 +226,24 @@ def main():
              + (f'<section class="bloc froid"><div class="large"><div class="tete"><h2>La sélection</h2></div>{grille(l, s, True)}</div></section>' if l else "")
              + f'<section class="bloc"><div class="large"><div class="prose">{c["corps"]}</div></div></section><section class="bloc froid"><div class="large"><div class="tete"><h2>À lire aussi</h2></div>{liste_guides(lies)}</div></section>',
              fil=[], ld=None)
+
+    if STYLES:
+        page("styles/", "Belle vaisselle par style", "Antique, art déco, moderne, scandinave, wabi-sabi ou fonctionnel : des pièces de table premium choisies par style, à égalité, sans classement.",
+             f'<div class="large chapo"><h1>Par style</h1><p>Des pièces de table choisies une à une, organisées par style et présentées à égalité, sans classement.</p></div>'
+             f'<section class="large" style="padding-bottom:4rem">{liste_styles()}</section>', fil=[])
+        for st in STYLES:
+            n = len(st["pieces"])
+            ld = {"@context": "https://schema.org", "@type": "ItemList", "name": st["nom"],
+                  "itemListElement": [{"@type": "ListItem", "position": i, "name": p["nom"]} for i, p in enumerate(st["pieces"], 1)]} if URL else None
+            page(f'styles/{st["slug"]}/', st["nom"],
+                 f'{st["accroche"]} {n} pièces premium à égalité, prix indicatifs.',
+                 f'<div class="large chapo style-chapo"><h1>{escape(st["nom"])}</h1><p>{escape(st["accroche"])}</p></div>'
+                 f'<div class="large"><figure class="style-bandeau"><img src="/{escape(st["bandeau"])}" alt=""></figure>'
+                 f'<p class="intro-style">{escape(st["intro"])}</p>'
+                 f'<p class="mention">Prix indicatifs, hors livraison : ils ont pu changer, celui du marchand fait foi. Aucun lien affilié : les boutons mènent aux pages des marchands, sans commission.</p>'
+                 f'<ul class="pieces-style">{"".join(carte_style(p) for p in st["pieces"])}</ul></div>'
+                 f'<section class="bloc froid"><div class="large"><div class="tete"><h2>Autres styles</h2><a href="/styles/">Tous les styles</a></div>{liste_styles()}</div></section>',
+                 fil=[("Par style", "styles/")], ld=ld)
 
     page("guides/", "Guides de la belle vaisselle", "Matières, tailles, nombre de pièces, dressage et entretien : nos guides pour choisir et garder une belle vaisselle.",
          f'<div class="large chapo"><h1>Guides</h1><p>Les réponses utiles avant d\'acheter, et les bons gestes après.</p></div><section class="large" style="padding-bottom:4rem">{liste_guides(GUIDES)}</section>')
@@ -220,20 +257,20 @@ def main():
 
     marchands = sorted({p["marchand"] for l in DATA["produits"].values() for p in l})
     simple("methode/", "Notre méthode", f"Comment {NOM} choisit les produits présentés et ce que le site ne fait pas.",
-           "<h2>Comment les produits arrivent ici</h2><p>La sélection de produits est en préparation. À terme, elle partira des catalogues de marchands partenaires, avec un premier tri qui écartera les articles jetables, hors sujet, en rupture ou sous un prix plancher fixé par rayon, puis des retraits ou mises en avant à la main.</p>"
+           "<h2>Comment les produits arrivent ici</h2><p>Les pièces présentées par style sont choisies une à une, à égalité et sans classement. La sélection par rayon est en préparation : à terme, elle partira des catalogues de marchands partenaires, avec un premier tri qui écartera les articles jetables, hors sujet, en rupture ou sous un prix plancher fixé par rayon, puis des retraits ou mises en avant à la main.</p>"
            "<h2>L'ordre d'affichage</h2><p>Quand la sélection sera en ligne, les articles mis en avant passeront en premier et les autres alterneront entre marchands. Aucune commission n'interviendra dans ce classement.</p>"
            "<h2>Ce que nous ne faisons pas</h2><p>Nous n'avons pas testé les articles présentés et nous ne leur donnons pas de note. Matières et prix viennent des informations des marchands : vérifiez-les sur leur fiche avant d'acheter. Seuls nos marchands partenaires sont représentés, pas tout le marché.</p>")
     simple("affiliation/", "Affiliation", f"La transparence de {NOM} sur les liens affiliés.",
-           "<p>Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission. Si des liens affiliés sont ajoutés plus tard, cette page et le pied de page seront mis à jour avant leur mise en ligne, et les liens seront signalés comme tels.</p><p>La vente, la livraison et le service après-vente relèvent uniquement du marchand.</p>"
+           "<p>Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission : les boutons « Voir chez… » des pages par style sont des liens ordinaires vers les marchands. Si des liens affiliés sont ajoutés plus tard, cette page et le pied de page seront mis à jour avant leur mise en ligne, et les liens seront signalés comme tels.</p><p>La vente, la livraison et le service après-vente relèvent uniquement du marchand.</p>"
            + ("<h2>Marchands présents</h2><ul>" + "".join(f"<li>{escape(m)}</li>" for m in marchands) + "</ul>" if marchands else ""))
     simple("mentions-legales/", "Mentions légales", f"Éditeur, hébergement et responsabilité du site {NOM}.",
            f'<h2>Éditeur</h2><p>{champ("editeur", "nom ou raison sociale")}, éditeur particulier<br>{"SIRET : " + escape(CFG["siret"]) + "<br>" if CFG["siret"] else ""}Contact : {champ("email", "adresse e-mail")}</p><p>Directeur de la publication : {champ("editeur", "nom")}</p>'
-           f'<h2>Hébergement</h2><p>{escape(CFG["hebergeur"])}</p><h2>Propriété intellectuelle</h2><p>Les textes et dessins du site sont protégés. Les marques, noms et photos de produits appartiennent à leurs propriétaires et sont fournis par les marchands partenaires.</p>'
+           f'<h2>Hébergement</h2><p>{escape(CFG["hebergeur"])}</p><h2>Propriété intellectuelle</h2><p>Les textes et dessins du site sont protégés. Les marques, noms et photos de produits appartiennent à leurs propriétaires.</p>'
            "<h2>Responsabilité</h2><p>Les informations sont données à titre indicatif. Prix, disponibilité et caractéristiques sont à vérifier chez le marchand.</p>")
     simple("confidentialite/", "Confidentialité", f"Données et cookies : ce que fait et ne fait pas {NOM}.",
            "<h2>Sur ce site</h2><p>Nous ne déposons aucun cookie et n'utilisons aucun outil de mesure d'audience. L'hébergeur peut conserver des journaux techniques, dont l'adresse IP, pour la sécurité du service.</p>"
            "<h2>Images des marchands</h2><p>Si des photos de produits fournies par des marchands sont ajoutées plus tard, elles pourront être chargées depuis leurs serveurs, qui recevront alors votre adresse IP et des informations techniques sur votre navigateur.</p>"
-           f'<h2>Liens affiliés</h2><p>Quand vous cliquez vers un marchand, vous passez par Awin, qui peut utiliser des cookies ou des identifiants pour attribuer la vente. Consultez la <a href="https://www.awin.com/fr/politique-de-confidentialite">politique de confidentialité d\'Awin</a> et celle du marchand.</p><h2>Vos droits</h2><p>Vous pouvez demander l\'accès à vos données ou leur suppression à {champ("email", "adresse e-mail")}, et saisir la <a href="https://www.cnil.fr/">CNIL</a>.</p>')
+           f'<h2>Liens vers les marchands</h2><p>Les boutons « Voir chez… » sont des liens ordinaires, sans affiliation ni commission. Si des liens affiliés sont ajoutés plus tard, cette page décrira les cookies ou identifiants utilisés pour attribuer les ventes avant leur mise en ligne.</p><h2>Vos droits</h2><p>Vous pouvez demander l\'accès à vos données ou leur suppression à {champ("email", "adresse e-mail")}, et saisir la <a href="https://www.cnil.fr/">CNIL</a>.</p>')
     page("404.html", "Page introuvable", "Cette page n'existe pas.", '<div class="large chapo"><h1>Page introuvable</h1><p>Elle a peut-être été déplacée. <a href="/">Revenir à l\'accueil</a></p></div>', index=False)
 
     if PROD:

@@ -1,0 +1,440 @@
+[
+  {
+    "slug": "vaisselle-style-antique",
+    "nom": "Vaisselle style antique",
+    "accroche": "Porcelaine de Limoges, argenterie et cristal taillé : les pièces à transmettre.",
+    "intro": "La vaisselle style antique, ce sont les grandes maisons françaises — Bernardaud à Limoges, Christofle à Paris — et des pièces pensées pour durer des décennies : porcelaine fine aux reliefs sculptés, métal argenté aux motifs Empire, cristal taillé à la main. Des pièces à égalité, sans classement, pour composer une table de fête ou offrir un cadeau qui se transmet.",
+    "bandeau": "img/bandeau-antique.jpg",
+    "pieces": [
+      {
+        "nom": "Bernardaud Ecume",
+        "marque": "Bernardaud · Limoges",
+        "desc": "L'icône de Bernardaud : une porcelaine de Limoges dont la bordure est sculptée en reliefs d'écume de mer, comme une vague figée. Le blanc est profond, presque nacré, et l'assiette se suffit à elle-même sur une nappe en lin — c'est la pièce que l'on offre pour un mariage quand on veut offrir juste.",
+        "traits": [
+          "Porcelaine de Limoges, fabriquée en France",
+          "Reliefs d'écume sculptés dans la masse",
+          "Assiette plate 26 cm, blanc intemporel"
+        ],
+        "fit": "Convient très bien si vous constituez un service de mariage ou cherchez un cadeau qui traverse les générations.",
+        "prix": "Prix indicatif : autour de 60 à 68 € l'assiette plate 26 cm, voir le marchand pour le tarif actuel",
+        "image": "img/bernardaud-ecume.jpg",
+        "alt": "Assiette plate Bernardaud Ecume en porcelaine blanche aux reliefs d'écume",
+        "lien": "https://www.bernardaud.com/en-gb/pt/ecume-assiette-a-diner-26-cm",
+        "marchand": "Bernardaud"
+      },
+      {
+        "nom": "Christofle Malmaison",
+        "marque": "Christofle · Paris, depuis 1830",
+        "desc": "Le motif palmette, inspiré de l'Empire et du château de Malmaison, court sur le manche de chaque couvert. En métal argenté, l'ensemble de 24 pièces pour six personnes est la définition même du beau couvert français : poids juste, brillant profond, coffret de rangement inclus.",
+        "traits": [
+          "Métal argenté, motif palmette Empire",
+          "24 pièces pour 6 personnes, coffret inclus",
+          "Maison parisienne fondée en 1830"
+        ],
+        "fit": "Convient très bien si vous recevez souvent et voulez des couverts de grandes occasions, pas du quotidien.",
+        "prix": "Prix indicatif : autour de 3 180 € l'ensemble 24 pièces, voir le marchand pour le tarif actuel",
+        "image": "img/christofle-malmaison.jpg",
+        "alt": "Couverts Christofle Malmaison en métal argenté",
+        "lien": "https://www.christofle.com/eu_fr/flatware-set-for-6-people-24-pieces-malmaison-silver-plat-b00018824.html",
+        "marchand": "Christofle"
+      },
+      {
+        "nom": "Christofle Iriana",
+        "marque": "Christofle · Cristal",
+        "desc": "Un cristal taillé en facettes qui accroche la lumière comme un bijou. Le verre à vin rouge Iriana, 19 cl, a la finesse des grandes cristalleries et ce petit poids en main qui change le geste. Le coffret de deux est un cadeau d'exception, pour les dîners qui comptent.",
+        "traits": [
+          "Cristal taillé, facettes joaillières",
+          "Verre à vin rouge 19 cl, hauteur 19,5 cm",
+          "Coffret de 2 verres"
+        ],
+        "fit": "Convient très bien si vous aimez le vin et les tables où le verre fait partie du spectacle.",
+        "prix": "Prix indicatif : autour de 315 € le coffret de 2 verres, voir le marchand pour le tarif actuel",
+        "image": "img/christofle-iriana.jpg",
+        "alt": "Verre à vin rouge Christofle Iriana en cristal taillé",
+        "lien": "https://www.cristallerie-de-paris.fr/fr_FR/products/coffret-2-verres-a-vin-rouge-b07962002-iriana-christofle-6999",
+        "marchand": "Cristallerie de Paris"
+      },
+      {
+        "nom": "Villeroy & Boch Manufacture Collier",
+        "marque": "Villeroy & Boch · Manufacture",
+        "desc": "La ligne Manufacture de Villeroy & Boch joue la porcelaine comme une matière d'atelier : le vase Collier noir porte une texture perlée, presque textile, qui capte la lumière en douceur. Posé au centre d'une table antique, il fait le lien entre l'argenterie et le bouquet.",
+        "traits": [
+          "Porcelaine premium texturée effet perles",
+          "Vase noir, hauteur environ 18 cm",
+          "Ligne Manufacture, esprit atelier"
+        ],
+        "fit": "Convient très bien si vous voulez un centre de table sculptural sans quitter le registre classique.",
+        "prix": "Prix indicatif : autour de 36 à 45 € le vase, voir le marchand pour le tarif actuel",
+        "image": "img/villeroy-manufacture-collier.jpg",
+        "alt": "Vase Villeroy & Boch Manufacture Collier noir en porcelaine texturée",
+        "lien": "https://www.villeroy-boch.fr/p/manufacture-vase-1016825511/",
+        "marchand": "Villeroy & Boch"
+      },
+      {
+        "nom": "Cire Trudon Abd El Kader",
+        "marque": "Cire Trudon · depuis 1643",
+        "desc": "La plus ancienne manufacture de cire au monde, fournisseur de Versailles, parfume cette bougie au thé à la menthe, au jasmin et au gingembre — un souvenir des côtes d'Afrique du Nord. Le verre vert soufflé bouche, l'étiquette dorée : l'objet est aussi beau éteint qu'allumé.",
+        "traits": [
+          "Maison fondée en 1643, cire végétale",
+          "Notes de menthe, thé et jasmin",
+          "Bougie classique 270 g, verre soufflé"
+        ],
+        "fit": "Convient très bien si vous cherchez le cadeau d'exception qui ne se trompe jamais.",
+        "prix": "Prix indicatif : autour de 95 € la bougie 270 g, voir le marchand pour le tarif actuel",
+        "image": "img/cire-trudon-abd-el-kader.jpg",
+        "alt": "Bougie Cire Trudon Abd El Kader dans son verre vert soufflé",
+        "lien": "https://trudon.com/eu_fr/abd-el-kader-bougie-classique-270g.html",
+        "marchand": "Trudon"
+      }
+    ]
+  },
+  {
+    "slug": "deco-art-deco-salon",
+    "nom": "Table art déco",
+    "accroche": "Noir profond, cristal et géométrie : l'esprit des années 1920 sur la table.",
+    "intro": "La déco art déco aime les contrastes : porcelaine noire aux reliefs d'ardoise, verres en cristallin aux lignes tendues, bougies iconiques et verre soufflé bouche. Des pièces à égalité, sans classement, pour une table qui a du caractère sans crier.",
+    "bandeau": "img/bandeau-art-deco.jpg",
+    "pieces": [
+      {
+        "nom": "Villeroy & Boch Manufacture Rock",
+        "marque": "Villeroy & Boch · Manufacture Rock",
+        "desc": "Une porcelaine noire aux reliefs d'ardoise, mate et minérale, qui fait ressortir tout ce qu'on pose dessus — un plat doré, des herbes, un dessert clair. C'est l'assiette des tables du soir, celle qu'on choisit quand on veut du théâtre sans décor.",
+        "traits": [
+          "Porcelaine premium noire, reliefs ardoise",
+          "Assiette plate 27 cm",
+          "Passe au lave-vaisselle et au micro-ondes"
+        ],
+        "fit": "Convient très bien si vous dressez des tables du soir contrastées, bougies et laiton à l'appui.",
+        "prix": "Prix indicatif : autour de 25 € l'assiette plate, voir le marchand pour le tarif actuel",
+        "image": "img/villeroy-manufacture-rock.jpg",
+        "alt": "Assiette plate noire Villeroy & Boch Manufacture Rock",
+        "lien": "https://www.laredoute.fr/ppdp/prod-521850303.aspx",
+        "marchand": "La Redoute"
+      },
+      {
+        "nom": "Spiegelau Lifestyle Vin Blanc",
+        "marque": "Spiegelau · Lifestyle",
+        "desc": "Des verres en cristallin aux lignes géométriques, presque architecturales, taillées pour les blancs vifs. Le set de quatre reste raisonnable pour une qualité de cristallerie allemande, et la forme change des verres ronds habituels.",
+        "traits": [
+          "Cristallin, fabrication allemande",
+          "Set de 4 verres à vin blanc 44 cl",
+          "Lignes géométriques contemporaines"
+        ],
+        "fit": "Convient très bien si vous voulez des verres à vin blanc qui ont une vraie silhouette.",
+        "prix": "Prix indicatif : autour de 32 € le set de 4, voir le marchand pour le tarif actuel",
+        "image": "img/spiegelau-lifestyle.jpg",
+        "alt": "Verres à vin blanc Spiegelau Lifestyle en cristallin",
+        "lien": "https://www.spiegelau.com/fr-fr/spiegelau-lifestyle-verre-a-vin-blanc/4450172",
+        "marchand": "Spiegelau"
+      },
+      {
+        "nom": "Diptyque Baies",
+        "marque": "Diptyque · Paris",
+        "desc": "La bougie la plus célèbre de Diptyque : roses et feuilles de cassis, un parfum vert et fruité qui remplit une pièce sans l'écraser. L'ovale noir et blanc est devenu une icône du design parisien — on la reconnaît de loin, sur une console comme sur une table.",
+        "traits": [
+          "Parfum iconique rose et cassis",
+          "Bougie classique 190 g, environ 60 h",
+          "Maison parisienne, ovale signature"
+        ],
+        "fit": "Convient très bien si vous voulez le parfum d'intérieur que tout le monde reconnaît et apprécie.",
+        "prix": "Prix indicatif : autour de 65 € la bougie 190 g, voir le marchand pour le tarif actuel",
+        "image": "img/diptyque-baies.jpg",
+        "alt": "Bougie Diptyque Baies 190 g",
+        "lien": "https://diptyqueparis.com/fr-fr/products/bougie-modele-classique-baies-b2",
+        "marchand": "Diptyque"
+      },
+      {
+        "nom": "Loberon Vase Anlevon",
+        "marque": "Loberon · Verre soufflé bouche",
+        "desc": "Un vase en verre soufflé à la bouche, finition vieillie, chaque pièce légèrement unique. Sa grande silhouette beige accueille des branches, des pampas ou un bouquet généreux, et sa matière artisanale réchauffe les intérieurs trop lisses.",
+        "traits": [
+          "Verre soufflé à la bouche, pièce unique",
+          "Grand format, environ 31 × 43 cm",
+          "Finition vieillie, esprit brocante chic"
+        ],
+        "fit": "Convient très bien si vous aimez les pièces artisanales qui racontent quelque chose.",
+        "prix": "Prix indicatif : autour de 148 € le vase, voir le marchand pour le tarif actuel",
+        "image": "img/loberon-vase-anlevon.jpg",
+        "alt": "Vase Loberon Anlevon en verre soufflé, ambiance salon",
+        "lien": "https://www.loberon.fr/Accessoires/Plantes-et-pots/Vases/Vase-Anlevon-28055-4-1.html",
+        "marchand": "Loberon"
+      }
+    ]
+  },
+  {
+    "slug": "vaisselle-moderne",
+    "nom": "Vaisselle moderne",
+    "accroche": "Formes ondulantes, céramique mate et verre fin : la table contemporaine.",
+    "intro": "La vaisselle moderne a abandonné le rond parfait : assiettes ondulantes, céramiques mates aux couleurs profondes, petites pièces rectangulaires pensées comme des plateaux. Des pièces à égalité, sans classement, pour une table d'aujourd'hui, nette et vivante.",
+    "bandeau": "img/bandeau-moderne.jpg",
+    "pieces": [
+      {
+        "nom": "Villeroy & Boch NewWave",
+        "marque": "Villeroy & Boch · NewWave",
+        "desc": "La vague NewWave est devenue un classique du design de table : une porcelaine blanche dont le bord ondule, qui donne du mouvement à chaque dressage. L'assiette à pâtes, creuse et généreuse, est celle qu'on utilise le plus au quotidien.",
+        "traits": [
+          "Porcelaine premium blanche",
+          "Bords ondulants signature",
+          "Assiette à pâtes environ 28 cm"
+        ],
+        "fit": "Convient très bien si vous voulez une vaisselle blanche qui ne ressemble pas à celle de tout le monde.",
+        "prix": "Prix indicatif : autour de 40 € l'assiette à pâtes, voir le marchand pour le tarif actuel",
+        "image": "img/villeroy-newwave.jpg",
+        "alt": "Assiette Villeroy & Boch NewWave blanche aux bords ondulants",
+        "lien": "https://www.laredoute.fr/ppdp/prod-515029110.aspx",
+        "marchand": "La Redoute"
+      },
+      {
+        "nom": "Serax Pure",
+        "marque": "Serax · Pure by Pascale Naessens",
+        "desc": "La collection Pure, dessinée par Pascale Naessens pour Serax, est la référence des tables de chefs à la maison : céramique émaillée aux couleurs d'eau profonde, formes organiques, chaque pièce légèrement différente. L'assiette verte de 28 cm fait un fond magnifique aux plats clairs.",
+        "traits": [
+          "Céramique émaillée, coloris vert d'eau",
+          "Assiette ronde 28 cm",
+          "Design Pascale Naessens pour Serax"
+        ],
+        "fit": "Convient très bien si vous cuisinez des plats que vous aimez dresser comme au restaurant.",
+        "prix": "Prix indicatif : autour de 39 € l'assiette 28 cm, voir le marchand pour le tarif actuel",
+        "image": "img/serax-pure.jpg",
+        "alt": "Assiette Serax Pure verte en céramique émaillée",
+        "lien": "https://www.maisonsdumonde.com/FR/fr/p/assiette-ronde-ceramique-d28cm-pure-M20046287.htm",
+        "marchand": "Maisons du Monde"
+      },
+      {
+        "nom": "Spiegelau Salute Vin Rouge",
+        "marque": "Spiegelau · Salute",
+        "desc": "Des verres à vin rouge en cristallin, fins, légers, au ballon généreux de 55 cl qui laisse le vin respirer. Le set de quatre est le bon format pour équiper une table moderne sans investir dans du cristal taillé.",
+        "traits": [
+          "Cristallin fin et léger",
+          "Set de 4 verres à vin rouge 55 cl",
+          "Fabrication allemande"
+        ],
+        "fit": "Convient très bien si vous buvez du vin rouge régulièrement et voulez de beaux verres sans y laisser un budget cristal.",
+        "prix": "Prix indicatif : autour de 32 € le set de 4, voir le marchand pour le tarif actuel",
+        "image": "img/spiegelau-salute.jpg",
+        "alt": "Verre à vin rouge Spiegelau Salute rempli de vin rouge",
+        "lien": "https://www.spiegelau.com/fr-fr/spiegelau-salute-verre-a-vin-rouge/4720171",
+        "marchand": "Spiegelau"
+      },
+      {
+        "nom": "Serax Merci",
+        "marque": "Serax · Merci, La Nouvelle Table",
+        "desc": "De petites assiettes rectangulaires blanc cassé, pensées pour les apéritifs, les entrées, les desserts — tout ce qui se partage au centre de la table. La collection Merci, pour La Nouvelle Table, a ce fini mat et doux qui va avec toutes les nappes.",
+        "traits": [
+          "Céramique blanc cassé, fini mat",
+          "Format rectangulaire 14,5 × 10,5 cm",
+          "Idéale apéritif et entrées"
+        ],
+        "fit": "Convient très bien si vous recevez autour de petites assiettes à partager.",
+        "prix": "Prix indicatif : autour de 15 € la pièce, voir le marchand pour le tarif actuel",
+        "image": "img/serax-merci.jpg",
+        "alt": "Assiette rectangulaire Serax Merci blanc cassé",
+        "lien": "https://serax.com/fr/products/plate-rectangular-n3-m-off-white-la-nouvelle-table",
+        "marchand": "Serax"
+      }
+    ]
+  },
+  {
+    "slug": "deco-scandinave",
+    "nom": "Table scandinave",
+    "accroche": "Céramique mate, grès doux et formes simples : la chaleur danoise.",
+    "intro": "La déco scandinave, c'est Ferm Living à Copenhague, HKliving aux Pays-Bas, et une idée simple : des matières naturelles, des formes douces, rien de superflu. Des pièces à égalité, sans classement, pour une table lumineuse qui reste chaleureuse en hiver.",
+    "bandeau": "img/bandeau-scandinave.jpg",
+    "pieces": [
+      {
+        "nom": "Ferm Living Vase Vulca",
+        "marque": "Ferm Living · Vulca",
+        "desc": "Un vase en céramique à la texture de pierre, forme organique presque sculptée, qui tient lieu d'objet même sans fleurs. Le grand modèle blanc cassé trouve sa place sur une console, une table basse ou au sol, avec quelques branches.",
+        "traits": [
+          "Céramique texture pierre",
+          "Grand modèle, environ 36 cm de haut",
+          "Forme organique sculpturale"
+        ],
+        "fit": "Convient très bien si vous aimez les objets qui sont beaux même vides.",
+        "prix": "Prix indicatif : autour de 159 € le vase medium, voir le marchand pour le tarif actuel",
+        "image": "img/ferm-living-vulca.jpg",
+        "alt": "Vase Ferm Living Vulca en céramique pierre blanc cassé",
+        "lien": "https://www.asphaltgold.com/fr/products/ferm-living-vulca-vase-medium-offwhite-stone",
+        "marchand": "Asphaltgold"
+      },
+      {
+        "nom": "Ferm Living Bougie Vitto",
+        "marque": "Ferm Living · Vitto",
+        "desc": "Une bougie parfumée dans un verre teinté aux formes douces, pensée comme un petit objet de déco autant qu'un parfum. Environ cinquante heures de combustion, et un verre qu'on garde ensuite en pot à crayons ou en mini vase.",
+        "traits": [
+          "Bougie parfumée, environ 50 h",
+          "Verre teinté réutilisable",
+          "Design danois Ferm Living"
+        ],
+        "fit": "Convient très bien si vous voulez une bougie qui décore autant qu'elle parfume.",
+        "prix": "Prix indicatif : autour de 59 € la bougie, voir le marchand pour le tarif actuel",
+        "image": "img/ferm-living-vitto.jpg",
+        "alt": "Bougie parfumée Ferm Living Vitto",
+        "lien": "https://fermliving.com/products/vitto-scented-candle-h12-dark-grape",
+        "marchand": "Ferm Living"
+      },
+      {
+        "nom": "Costa Nova Pearl",
+        "marque": "Costa Nova · Portugal",
+        "desc": "Du grès portugais au bord perlé, blanc doux, fabriqué à partir de matières recyclées. L'assiette Pearl de 28 cm est la vaisselle scandinave par excellence : simple, mate, chaleureuse, et assez solide pour tous les jours.",
+        "traits": [
+          "Grès fin portugais, bord perlé",
+          "Assiette plate 28 cm",
+          "Matières recyclées, fabrication responsable"
+        ],
+        "fit": "Convient très bien si vous voulez une belle vaisselle du quotidien, pas seulement du dimanche.",
+        "prix": "Prix indicatif : autour de 17 à 23 € l'assiette, voir le marchand pour le tarif actuel",
+        "image": "img/costa-nova-pearl.jpg",
+        "alt": "Assiette Costa Nova Pearl blanche en grès au bord perlé",
+        "lien": "https://www.boozt.com/fr/fr/costa-nova/pearl-plate-28-cm_33073592",
+        "marchand": "Boozt"
+      }
+    ]
+  },
+  {
+    "slug": "vaisselle-wabi-sabi",
+    "nom": "Vaisselle wabi-sabi",
+    "accroche": "La beauté de l'imparfait : grès français, céramiques d'atelier, matières brutes.",
+    "intro": "Le wabi-sabi célèbre l'imperfection : émaux qui nuancent, bords irréguliers, traces de la main. En France, Jars Céramistes fabrique ce grès depuis 1857 ; HKliving et Serax déclinent l'esprit en pièces d'atelier. Des pièces à égalité, sans classement.",
+    "bandeau": "img/bandeau-wabi-sabi.jpg",
+    "pieces": [
+      {
+        "nom": "Jars Céramistes Maguelone",
+        "marque": "Jars Céramistes · depuis 1857",
+        "desc": "Fabriquée en France par Jars, la collection Maguelone porte un émail quartz aux nuances minérales, chaque pièce unique. La grande assiette de présentation de 31 cm transforme un plat simple en pièce de table — c'est le grès des grandes tables provençales.",
+        "traits": [
+          "Grès français, émail quartz nuancé",
+          "Assiette de présentation 31 cm",
+          "Chaque pièce légèrement unique"
+        ],
+        "fit": "Convient très bien si vous servez des plats à partager et aimez les matières vivantes.",
+        "prix": "Prix indicatif : autour de 42 € l'assiette XL, voir le marchand pour le tarif actuel",
+        "image": "img/jars-maguelone.jpg",
+        "alt": "Assiette de présentation Jars Maguelone émail quartz",
+        "lien": "https://www.jarsceramistes.com/collections/maguelone/products/assiette-xl-maguelone-quartz",
+        "marchand": "Jars Céramistes"
+      },
+      {
+        "nom": "HKliving Chef Ceramics",
+        "marque": "HKliving · Chef Ceramics",
+        "desc": "Une assiette de céramique rustique crème et brune, bords irréguliers, esprit atelier. HKliving la destine aux chefs, mais elle est parfaite à la maison pour les plats mijotés, les pâtes, tout ce qui demande une assiette qui a une âme.",
+        "traits": [
+          "Céramique rustique crème et brun",
+          "Assiette plate 26 cm",
+          "Finitions artisanales irrégulières"
+        ],
+        "fit": "Convient très bien si vous préférez les assiettes qui racontent la main qui les a faites.",
+        "prix": "Prix indicatif : autour de 22 € l'assiette, voir le marchand pour le tarif actuel",
+        "image": "img/hkliving-chef-ceramics.jpg",
+        "alt": "Assiette HKliving Chef Ceramics crème rustique",
+        "lien": "https://www.mikadodeco.be/produit.html?handle=hkliving-assiette-plat-rustic-blue-26-set-0",
+        "marchand": "Mikado Deco"
+      },
+      {
+        "nom": "Jars Céramistes Plume",
+        "marque": "Jars Céramistes · Plume",
+        "desc": "L'émail nacre de la collection Plume irise à la lumière, entre blanc, gris et reflets d'huître. L'assiette plate de 26 cm, légèrement ovale, est d'une délicatesse rare pour du grès — la pièce wabi-sabi version joaillerie.",
+        "traits": [
+          "Grès français, émail nacre irisé",
+          "Assiette plate 26 × 23,5 cm",
+          "Nuances uniques par pièce"
+        ],
+        "fit": "Convient très bien si vous dressez des entrées fines et des desserts comme des bijoux.",
+        "prix": "Prix indicatif : autour de 44 € l'assiette plate, voir le marchand pour le tarif actuel",
+        "image": "img/jars-plume.jpg",
+        "alt": "Assiette Jars Plume émail nacre aux nuances irisées",
+        "lien": "https://www.jarsceramistes.com/en/products/assiette-l-plume-nacre",
+        "marchand": "Jars Céramistes"
+      },
+      {
+        "nom": "HKliving Vase Mould Shape",
+        "marque": "HKliving · Mould Shape",
+        "desc": "Un vase en céramique mate aux formes moulées, presque primitives, dans un écru doux. Il accueille des branches sèches, des graminées, ou rien du tout : sa silhouette suffit à habiller une étagère.",
+        "traits": [
+          "Céramique mate écru",
+          "Forme moulée sculpturale",
+          "Hauteur environ 35 cm"
+        ],
+        "fit": "Convient très bien si vous composez des coins déco calmes, matières brutes et lumière douce.",
+        "prix": "Prix indicatif : autour de 23 € le vase, voir le marchand pour le tarif actuel",
+        "image": "img/hkliving-vase-mould.jpg",
+        "alt": "Vase HKliving Mould Shape en céramique mate",
+        "lien": "https://www.laredoute.fr/ppdp/prod-531613996.aspx",
+        "marchand": "La Redoute"
+      },
+      {
+        "nom": "Serax Earth",
+        "marque": "Serax · Earth by Marie Michielssen",
+        "desc": "Un vase en papier mâché beige, matière humble travaillée comme une sculpture. La collection Earth de Marie Michielssen pour Serax est le wabi-sabi à l'état pur : brut, léger, imparfait, et d'une présence étonnante pour du papier.",
+        "traits": [
+          "Papier mâché, finition brute",
+          "Vase 40 cm de haut",
+          "Design Marie Michielssen"
+        ],
+        "fit": "Convient très bien si vous aimez les objets d'artisanat qui assument leur matière.",
+        "prix": "Prix indicatif : autour de 139 € le vase, voir le marchand pour le tarif actuel",
+        "image": "img/serax-earth.jpg",
+        "alt": "Vase Serax Earth beige en papier mâché",
+        "lien": "https://serax.com/fr/products/vase-beige-paper-mache-earth",
+        "marchand": "Serax"
+      }
+    ]
+  },
+  {
+    "slug": "deco-fonctionnelle-minimaliste",
+    "nom": "Table fonctionnelle minimaliste",
+    "accroche": "Verre fin, formes justes : peu de pièces, mais les bonnes.",
+    "intro": "La déco fonctionnelle minimaliste ne garde que des pièces belles et utiles : des verres à vin irréprochables et une bougie qui parfume juste. Des pièces à égalité, sans classement, pensées pour durer des années.",
+    "bandeau": "img/bandeau-fonctionnel.jpg",
+    "pieces": [
+      {
+        "nom": "Riedel Ouverture Vin Blanc",
+        "marque": "Riedel · Ouverture",
+        "desc": "Riedel est la référence des verres à vin, et la gamme Ouverture est sa porte d'entrée : cristallin fin, forme étudiée pour les blancs, coffret de deux. C'est le verre qu'on achète une fois et qu'on garde, en le lavant à la main avec respect.",
+        "traits": [
+          "Cristallin fin, forme vin blanc",
+          "Coffret de 2 verres",
+          "Maison autrichienne de référence"
+        ],
+        "fit": "Convient très bien si vous voulez de vrais verres à vin blanc sans collectionner les formes.",
+        "prix": "Prix indicatif : autour de 27 € le coffret de 2, voir le marchand pour le tarif actuel",
+        "image": "img/riedel-ouverture.jpg",
+        "alt": "Verres à vin blanc Riedel Ouverture",
+        "lien": "https://www.riedel.com/fr-fr/riedel-ouverture-vin-blanc/640800005",
+        "marchand": "Riedel"
+      },
+      {
+        "nom": "Spiegelau Authentis Bordeaux",
+        "marque": "Spiegelau · Authentis",
+        "desc": "Le verre à Bordeaux classique, grand ballon de 65 cl, en cristallin allemand. Le lot de quatre équipe une table d'amateurs pour des années : forme juste, bord fin, et cette transparence qui laisse voir la robe du vin.",
+        "traits": [
+          "Cristallin, grand ballon 65 cl",
+          "Lot de 4 verres à Bordeaux",
+          "Fabrication allemande"
+        ],
+        "fit": "Convient très bien si vos dîners tournent autour de belles bouteilles de rouge.",
+        "prix": "Prix indicatif : autour de 40 € le lot de 4, voir le marchand pour le tarif actuel",
+        "image": "img/spiegelau-authentis.jpg",
+        "alt": "Verre à Bordeaux Spiegelau Authentis",
+        "lien": "https://www.cave-spirituelle.com/spiegelau-4-verres-a-vin-bordeaux-authentis.html",
+        "marchand": "Cave Spirituelle"
+      },
+      {
+        "nom": "Diptyque Figuier",
+        "marque": "Diptyque · Paris",
+        "desc": "Le figuier en bougie : feuilles vertes, bois, lait de figue. C'est le parfum d'intérieur le plus apaisant de Diptyque, celui des salons calmes et des fins de journée. Un seul objet, un seul geste, et la pièce change d'atmosphère.",
+        "traits": [
+          "Notes de figuier, feuilles et bois",
+          "Bougie classique 190 g",
+          "Maison parisienne Diptyque"
+        ],
+        "fit": "Convient très bien si vous voulez un parfum d'intérieur vert et apaisant, jamais sucré.",
+        "prix": "Prix indicatif : autour de 65 € la bougie 190 g, voir le marchand pour le tarif actuel",
+        "image": "img/diptyque-figuier.jpg",
+        "alt": "Bougie Diptyque Figuier 190 g",
+        "lien": "https://diptyqueparis.com/fr-fr/products/bougie-modele-classique-figuier-fi2",
+        "marchand": "Diptyque"
+      }
+    ]
+  }
+]

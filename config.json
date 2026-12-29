@@ -1,0 +1,127 @@
+{
+  "nom": "Le Beau Service",
+  "url": "https://wandrillefm.github.io/beau-service",
+  "editeur": "Wandrille Fernex de Mongex",
+  "adresse": "",
+  "siret": "",
+  "email": "wandrille.fm@gmail.com",
+  "hebergeur": "GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
+  "import": {
+    "max_par_categorie": 48,
+    "max_par_marchand": 24,
+    "devises": [
+      "EUR"
+    ],
+    "marchands_exclus": [],
+    "mots_exclus": [
+      "jetable",
+      "plastique",
+      "mélamine",
+      "melamine",
+      "carton",
+      "dînette",
+      "dinette",
+      "jouet",
+      "poupée",
+      "chien",
+      "chat",
+      "gamelle",
+      "lot de stickers",
+      "coque",
+      "occasion",
+      "reconditionné",
+      "égouttoir",
+      "carte cadeau"
+    ]
+  },
+  "categories": {
+    "services-de-table": {
+      "prix_min": 90,
+      "mots": [
+        "service de table",
+        "services de table",
+        "service vaisselle",
+        "service à vaisselle",
+        "service d'assiettes",
+        "service complet",
+        "coffret assiettes"
+      ]
+    },
+    "couverts": {
+      "prix_min": 40,
+      "mots": [
+        "ménagère",
+        "couverts",
+        "couverts de table",
+        "fourchette",
+        "fourchettes",
+        "cuillère",
+        "cuillères",
+        "couteaux de table",
+        "couteau de table",
+        "couteaux à steak"
+      ]
+    },
+    "verres": {
+      "prix_min": 15,
+      "mots": [
+        "verre à vin",
+        "verres à vin",
+        "verre à eau",
+        "verres à eau",
+        "verre à pied",
+        "verres à pied",
+        "flûte à champagne",
+        "flûtes à champagne",
+        "coupe à champagne",
+        "coupes à champagne",
+        "gobelet",
+        "gobelets",
+        "carafe",
+        "verres",
+        "verre à whisky"
+      ]
+    },
+    "tasses": {
+      "prix_min": 12,
+      "mots": [
+        "tasse",
+        "tasses",
+        "mug",
+        "mugs",
+        "théière",
+        "service à thé",
+        "service à café",
+        "sucrier"
+      ]
+    },
+    "plats-de-service": {
+      "prix_min": 25,
+      "mots": [
+        "plat de service",
+        "plat ovale",
+        "plat rond",
+        "plat creux",
+        "plat de présentation",
+        "saladier",
+        "soupière",
+        "saucière",
+        "légumier",
+        "plat à gâteau",
+        "plat à tarte",
+        "plateau de service"
+      ]
+    },
+    "assiettes": {
+      "prix_min": 12,
+      "mots": [
+        "assiette",
+        "assiettes",
+        "bol",
+        "bols",
+        "coupelle",
+        "coupelles"
+      ]
+    }
+  }
+}

@@ -158,6 +158,22 @@
         "alt": "Vase Loberon Anlevon en verre soufflé, ambiance salon",
         "lien": "https://www.loberon.fr/Accessoires/Plantes-et-pots/Vases/Vase-Anlevon-28055-4-1.html",
         "marchand": "Loberon"
+      },
+      {
+        "nom": "Haviland Tiara blanc or",
+        "marque": "Haviland · Limoges",
+        "desc": "Une saucière comme un bijou : porcelaine de Limoges blanche ceinturée d'un diadème de motifs diamant en or, en hommage aux joailliers parisiens. Ses deux becs verseurs et son présentoir assorti font de la sauce un moment de table à part entière.",
+        "traits": [
+          "Porcelaine de Limoges, fabriquée en France",
+          "Diadème art déco en or, motifs diamant",
+          "Saucière 30 cl sur présentoir, Ø 17,5 cm"
+        ],
+        "fit": "Convient très bien si vous dressez une table de fête et voulez que même la sauce arrive en grande tenue.",
+        "prix": "Prix indicatif : autour de 518 € la saucière, voir le marchand pour le tarif actuel",
+        "image": "img/haviland-tiara-sauciere.jpg",
+        "alt": "Saucière Haviland Tiara blanc or en porcelaine de Limoges à décor doré",
+        "lien": "https://www.haviland.fr/en/la-table/les-collections/collection-relief/tiara-blanc-or/sauciere-tiara-blanc-or-2/?v=82a9e4d26595",
+        "marchand": "Haviland"
       }
     ]
   },
@@ -231,6 +247,22 @@
         "alt": "Assiette rectangulaire Serax Merci blanc cassé",
         "lien": "https://serax.com/fr/products/plate-rectangular-n3-m-off-white-la-nouvelle-table",
         "marchand": "Serax"
+      },
+      {
+        "nom": "Alessi Dressed",
+        "marque": "Alessi · Marcel Wanders",
+        "desc": "Des couverts en inox poli miroir dont l'ornement se cache : Marcel Wanders a placé le décor en relief au dos des pièces, là où on ne le découvre qu'en les prenant en main. Sobres de face, baroques en coulisses, ils passent au lave-vaisselle.",
+        "traits": [
+          "Inox 18/10 poli miroir, décor en relief au dos",
+          "24 pièces pour 6 personnes, coffret cadeau",
+          "Design Marcel Wanders pour Alessi"
+        ],
+        "fit": "Convient très bien si vous aimez les tables épurées avec un détail qui se remarque quand on s'assoit.",
+        "prix": "Prix indicatif : autour de 220 à 295 € le coffret 24 pièces, voir le marchand pour le tarif actuel",
+        "image": "img/alessi-dressed.jpg",
+        "alt": "Couverts Alessi Dressed en inox poli miroir",
+        "lien": "https://www.madeindesign.com/prod-menagere-dressed-metal-coffret-24-pieces-alessi-refmw03s24.html",
+        "marchand": "Made in Design"
       }
     ]
   },
@@ -287,6 +319,38 @@
         "image": "img/costa-nova-pearl.jpg",
         "alt": "Assiette Costa Nova Pearl blanche en grès au bord perlé",
         "lien": "https://www.boozt.com/fr/fr/costa-nova/pearl-plate-28-cm_33073592",
+        "marchand": "Boozt"
+      },
+      {
+        "nom": "Iittala Teema",
+        "marque": "Iittala · Kaj Franck, 1952",
+        "desc": "L'assiette finlandaise par excellence : vitro-porcelaine blanche, forme simple pensée par Kaj Franck en 1952 pour durer et se combiner avec tout. Elle passe au four, au micro-ondes et au lave-vaisselle, et son blanc met les plats en valeur sans jamais voler la vedette.",
+        "traits": [
+          "Vitro-porcelaine blanche, design Kaj Franck (1952)",
+          "Assiette plate Ø 26 cm, empilable",
+          "Four, micro-ondes et lave-vaisselle"
+        ],
+        "fit": "Convient très bien si vous constituez un service du quotidien beau, solide et facile à compléter pièce par pièce.",
+        "prix": "Prix indicatif : autour de 19 à 25 € l'assiette 26 cm, voir le marchand pour le tarif actuel",
+        "image": "img/iittala-teema.jpg",
+        "alt": "Assiette plate Iittala Teema blanche 26 cm",
+        "lien": "https://www.scandinavia-design.fr/shop/en/white-teema-tableware/5651-o26cm-teema-plate-white-1005470-6411800072441.html",
+        "marchand": "Scandinavia Design"
+      },
+      {
+        "nom": "Broste Copenhagen Nordic Sea",
+        "marque": "Broste Copenhagen · Danemark",
+        "desc": "Un grand plat ovale en grès à la glaçure réactive bleu-gris, inspirée de la mer du Nord par temps de tempête : chaque pièce sort du four légèrement différente. Fromages, fruits, rôtis ou salades composées, il présente tout avec ce côté artisanal chaleureux.",
+        "traits": [
+          "Grès à glaçure réactive, chaque pièce unique",
+          "Plat ovale 35,5 × 26,5 cm",
+          "Lave-vaisselle et micro-ondes"
+        ],
+        "fit": "Convient très bien si vous servez souvent au centre de la table et aimez les pièces qui ont du caractère.",
+        "prix": "Prix indicatif : autour de 49 à 65 € le plat ovale, voir le marchand pour le tarif actuel",
+        "image": "img/broste-nordic-sea.jpg",
+        "alt": "Plat ovale Broste Copenhagen Nordic Sea en grès bleu-gris",
+        "lien": "https://www.boozt.com/eu/en/broste/plate-oval-nordic-sea_28879221",
         "marchand": "Boozt"
       }
     ]
@@ -434,6 +498,38 @@
         "alt": "Bougie Diptyque Figuier 190 g",
         "lien": "https://diptyqueparis.com/fr-fr/products/bougie-modele-classique-figuier-fi2",
         "marchand": "Diptyque"
+      },
+      {
+        "nom": "Capdeco Vega",
+        "marque": "Capdeco · France",
+        "desc": "Des couverts français à la forme goutte d'eau : manche doux et effilé, parties métalliques en inox 18/10, un équilibre pensé pour la main autant que pour l'œil. Le coffret de 24 pièces équipe six convives, et chaque couvert se rachète aussi à la pièce.",
+        "traits": [
+          "Inox 18/10, savoir-faire coutelier français",
+          "Coffret 24 pièces pour 6 personnes",
+          "Pièces vendues aussi à l'unité"
+        ],
+        "fit": "Convient très bien si vous voulez un service complet élégant, facile à compléter au fil des ans.",
+        "prix": "Prix indicatif : autour de 310 € le coffret 24 pièces, voir le marchand pour le tarif actuel",
+        "image": "img/capdeco-vega.jpg",
+        "alt": "Couverts Capdeco Vega à manche goutte d'eau",
+        "lien": "https://capdeco-france.com/en/vega-colored-flatware/257-vega-24-piece-set.html",
+        "marchand": "Capdeco"
+      },
+      {
+        "nom": "Stelton EM77",
+        "marque": "Stelton · Erik Magnussen, 1977",
+        "desc": "L'icône danoise du fonctionnel : un pichet isotherme de 1 litre dont le bouchon basculant s'ouvre tout seul quand on verse et se referme quand on repose. L'ampoule en verre garde le chaud environ 9,5 heures et le froid environ 19 heures, et toutes les pièces se remplacent.",
+        "traits": [
+          "Pichet isotherme 1 L, ampoule en verre",
+          "Bouchon basculant breveté, plus bouchon à vis",
+          "Design Erik Magnussen (1977), fabriqué au Danemark"
+        ],
+        "fit": "Convient très bien si le café ou le thé reste sur la table tout le repas et que vous aimez les objets qui durent des décennies.",
+        "prix": "Prix indicatif : autour de 64 à 80 € le pichet 1 L selon les coloris, voir le marchand pour le tarif actuel",
+        "image": "img/stelton-em77.jpg",
+        "alt": "Pichet isotherme Stelton EM77 noir 1 litre",
+        "lien": "https://www.scandinavia-design.fr/STELTON/thermos-em77-erik-magnussen.html",
+        "marchand": "Scandinavia Design"
       }
     ]
   }

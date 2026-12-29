@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wandrillefm.github.io/beau-service/sitemap.xml
+Sitemap: https://beau-service.pages.dev/sitemap.xml

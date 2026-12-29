@@ -1,0 +1,21 @@
+name: Publier
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages }
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      # Étape Awin à réactiver quand le flux et les programmes seront prêts :
+      # - run: python awin_import.py
+      #   env: { AWIN_FEED_URL: "${{ secrets.AWIN_FEED_URL }}" }
+      - run: python build.py --prod
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - uses: actions/deploy-pages@v4

@@ -17,7 +17,7 @@ NOM, URL = CFG["nom"], CFG["url"].rstrip("/")
 f = ICI / "data" / "produits.json"
 DATA = json.loads(f.read_text("utf-8")) if f.exists() else {"demo": False, "date": "", "produits": {}}
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
-C, J, B = "#2141a8", "#f4d35e", "#fff"
+C, J, B = "#8a6d4b", "#e8e2d8", "#fff"
 
 
 def fr(iso):
@@ -81,14 +81,14 @@ ICONES = {
 HERO = svg("0 0 640 560", assiette(330, 285, 205, 1) + assiette(330, 285, 122, 2, "#eef2f6")
            + couvert(82, 130, 310, "fourchette") + couvert(572, 130, 310, "couteau")
            + assiette(82, 60, 54, 0) + f'<circle cx="560" cy="60" r="50" fill="{B}" opacity=".55"/><circle cx="560" cy="60" r="50" fill="none" stroke="{C}" stroke-width="3"/><circle cx="560" cy="60" r="33" fill="none" stroke="{C}" stroke-width="2"/>')
-FAVICON = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="{C}"/><circle cx="50" cy="50" r="36" fill="{B}"/><circle cx="50" cy="50" r="22" fill="{J}"/></svg>'
+FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#1c1a17"/><circle cx="50" cy="50" r="34" fill="none" stroke="#fff" stroke-width="3"/><circle cx="50" cy="50" r="20" fill="none" stroke="#b49b78" stroke-width="2"/></svg>'
 
 
 # --- Gabarits --------------------------------------------------------------
 PAGES = []
 
 
-def page(chemin, titre, desc, corps, fil=(), ld=None, index=True):
+def page(chemin, titre, desc, corps, fil=(), ld=None, index=True, image="img/bandeau-antique.jpg"):
     prefixe = "../" * chemin.count("/") or "./"
     canon = f"{URL}/{chemin}" if URL else ""
     index = index and PROD
@@ -110,13 +110,14 @@ def page(chemin, titre, desc, corps, fil=(), ld=None, index=True):
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t}</title><meta name="description" content="{escape(desc)}">
 {'' if index else '<meta name="robots" content="noindex">'}{f'<link rel="canonical" href="{escape(canon)}"><meta property="og:url" content="{escape(canon)}">' if canon else ''}
+{f'<meta property="og:image" content="{URL}/{image}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{URL}/{image}">' if URL and image else ''}
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="{escape(NOM)}"><meta property="og:title" content="{t}"><meta property="og:description" content="{escape(desc)}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">{ldjson}</head><body>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=20261229">{ldjson}</head><body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 {'<div class="demo">Aperçu : les produits affichés sont fictifs, en attendant votre flux Awin.</div>' if DATA["demo"] else ''}
-<header class="site"><div class="large"><a class="logo" href="/">{escape(NOM)}</a><nav class="menu" aria-label="Navigation principale">{menu}</nav></div></header>
+<header class="site"><div class="large"><a class="logo" href="/">Le <em>Beau</em> Service</a><nav class="menu" aria-label="Navigation principale">{menu}</nav></div></header>
 {miettes}<main id="contenu">{corps}</main>
-<footer class="site"><div class="large"><ul><li><a href="/styles/">Par style</a></li><li><a href="/methode/">Notre méthode</a></li><li><a href="/affiliation/">Affiliation</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul>
+<footer class="site"><div class="large"><p class="logo-pied">Le <em>Beau</em> Service</p><ul><li><a href="/styles/">Par style</a></li><li><a href="/methode/">Notre méthode</a></li><li><a href="/affiliation/">Affiliation</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul>
 <p>Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission.</p><p>© {date.today().year} {escape(NOM)}</p></div></footer>
 <script src="/main.js" defer></script></body></html>"""
     if chemin == "404.html":
@@ -210,9 +211,9 @@ def main():
     (SORTIE / ".nojekyll").write_text("", "utf-8")
 
     vedettes = [p for cat in CATS for p in produits(cat)[:2]][:8]
-    rayons = "".join(f'<li><a href="/{s}/">{ICONES[s]}<span>{escape(c["nom"])}</span></a></li>' for s, c in CATS.items())
+    rayons = "".join(f'<li><a href="/{s}/"><span>{escape(c["nom"])}</span><span class="fleche" aria-hidden="true">→</span></a></li>' for s, c in CATS.items())
     page("", f"{NOM} : belle vaisselle et arts de la table", "Assiettes, services, verres et couverts haut de gamme : une sélection de marchands en ligne et des guides clairs pour bien choisir sa vaisselle.",
-         f'<section class="hero"><div class="large"><div><h1>De la belle vaisselle, pour tous les jours</h1><p>Assiettes, verres et couverts choisis pour durer, avec des guides pour acheter juste.</p><a class="bouton" href="/assiettes/">Voir les assiettes</a></div>{HERO}</div></section>'
+         f'<section class="hero"><div class="large"><div class="hero-texte"><h1>De la belle vaisselle, pour tous les jours</h1><p>Assiettes, verres et couverts choisis pour durer, avec des guides pour acheter juste.</p><p class="hero-liens"><a class="bouton" href="/styles/">Découvrir par style</a><a class="lien-sobre" href="/assiettes/">Voir les assiettes</a></p></div><figure class="hero-photo"><img src="/img/bandeau-antique.jpg" alt="Table dressée avec des assiettes à motifs floraux, des couverts à manche en bambou et des verres" width="1600" height="1069"></figure></div></section>'
          f'<section class="bloc"><div class="large"><div class="tete"><h2>Que cherchez-vous ?</h2></div><ul class="rayons">{rayons}</ul></div></section>'
          + (f'<section class="bloc froid"><div class="large"><div class="tete"><h2>Dans la sélection</h2></div>{grille(vedettes, "accueil")}</div></section>' if vedettes else "")
          + (f'<section class="bloc"><div class="large"><div class="tete"><h2>Par style</h2><a href="/styles/">Tous les styles</a></div>{liste_styles()}</div></section>' if STYLES else "")
@@ -243,7 +244,7 @@ def main():
                  f'<p class="mention">Prix indicatifs, hors livraison : ils ont pu changer, celui du marchand fait foi. Aucun lien affilié : les boutons mènent aux pages des marchands, sans commission.</p>'
                  f'<ul class="pieces-style">{"".join(carte_style(p) for p in st["pieces"])}</ul></div>'
                  f'<section class="bloc froid"><div class="large"><div class="tete"><h2>Autres styles</h2><a href="/styles/">Tous les styles</a></div>{liste_styles()}</div></section>',
-                 fil=[("Par style", "styles/")], ld=ld)
+                 fil=[("Par style", "styles/")], ld=ld, image=st["bandeau"])
 
     page("guides/", "Guides de la belle vaisselle", "Matières, tailles, nombre de pièces, dressage et entretien : nos guides pour choisir et garder une belle vaisselle.",
          f'<div class="large chapo"><h1>Guides</h1><p>Les réponses utiles avant d\'acheter, et les bons gestes après.</p></div><section class="large" style="padding-bottom:4rem">{liste_guides(GUIDES)}</section>')
@@ -285,7 +286,7 @@ def main():
         for u in re.findall(r'(?:href|src)="([^"#]+)"', h.read_text("utf-8")):
             if re.match(r"[a-z]+:", u):
                 continue
-            cible = h.parent / u
+            cible = h.parent / u.split("?")[0]
             if not (cible / "index.html" if cible.is_dir() else cible).exists():
                 casses += 1
                 print(f"Lien cassé : {h.relative_to(SORTIE)} -> {u}")

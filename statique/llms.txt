@@ -1,0 +1,10 @@
+# Le Beau Service
+
+Site français sur la belle vaisselle : assiettes, services de table, verres, couverts, tasses et plats de service, avec des guides pour acheter juste (nombre de pièces, dresser une table, porcelaine, grès et faïence, taille des assiettes, entretien).
+
+Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission. La sélection de produits est en préparation.
+
+- Accueil : https://wandrillefm.github.io/beau-service/
+- Guides : https://wandrillefm.github.io/beau-service/guides/
+- Méthode : https://wandrillefm.github.io/beau-service/methode/
+- Affiliation : https://wandrillefm.github.io/beau-service/affiliation/

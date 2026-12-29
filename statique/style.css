@@ -72,3 +72,31 @@ footer.site p{max-width:75ch}
 @media(max-width:560px){body{font-size:1rem}.rayons a{flex-direction:column;align-items:flex-start;gap:.6rem}.liste-guides a{grid-template-columns:1fr}
 section.bloc{padding:2.8rem 0}.produits{gap:1.6rem .9rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* --- Par style : sélection éditoriale premium --- */
+.style-chapo h1,.pieces-style h3{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.style-bandeau{margin:0 0 2rem}
+.style-bandeau img{width:100%;max-height:420px;object-fit:cover;border-radius:6px}
+.intro-style{font-size:1.12rem;max-width:68ch;margin:0 0 1.2rem}
+.styles-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 1.5rem;list-style:none;padding:0;margin:0}
+.styles-grille a{display:grid;gap:.35rem;color:inherit;text-decoration:none}
+.style-vignette{display:block;overflow:hidden;border-radius:6px}
+.style-vignette img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.styles-grille a:hover .style-vignette img{transform:scale(1.04)}
+.styles-grille strong{font:500 1.3rem/1.2 Georgia,"Times New Roman",serif;color:var(--cobalt)}
+.styles-grille span:last-child{color:var(--gris);font-size:.95rem}
+.pieces-style{display:grid;grid-template-columns:repeat(2,1fr);gap:2.6rem 2rem;list-style:none;padding:0;margin:0 0 4rem}
+.piece-style{display:flex;flex-direction:column;background:#fff}
+.photo-style{border:1px solid var(--trait);border-radius:6px;overflow:hidden}
+.photo-style img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.marque-style{color:var(--gris);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin:1rem 0 .2rem}
+.pieces-style h3{font-size:1.45rem;margin:0 0 .5rem}
+.piece-style p{margin:0 0 .7rem}
+.traits-style{margin:0 0 .7rem;padding-left:1.1rem;color:var(--gris);font-size:.95rem}
+.fit-style{font-style:italic}
+.prix-style{font-weight:600}
+.bouton-petit{align-self:flex-start;margin-top:auto;display:inline-block;border:1.5px solid var(--cobalt);color:var(--cobalt);text-decoration:none;padding:.5rem 1.1rem;border-radius:99px;font-weight:600}
+.bouton-petit:hover{background:var(--cobalt);color:#fff}
+@media(max-width:900px){.styles-grille{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){body{background:#fff}.pieces-style{grid-template-columns:1fr}.style-bandeau{display:none}}
+@media(max-width:480px){.styles-grille{grid-template-columns:1fr}}

@@ -2,9 +2,12 @@
 
 Site français sur la belle vaisselle : assiettes, services de table, verres, couverts, tasses et plats de service, avec des guides pour acheter juste (nombre de pièces, dresser une table, porcelaine, grès et faïence, taille des assiettes, entretien).
 
-Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission. La sélection de produits est en préparation.
+Une sélection éditoriale de pièces de table premium est présentée par style (antique, art déco, moderne, scandinave, wabi-sabi, fonctionnel minimaliste), à égalité et sans classement, avec prix indicatifs et boutons ordinaires vers les marchands.
+
+Le site ne contient pour le moment aucun lien affilié et ne touche aucune commission. La sélection de produits par rayon est en préparation.
 
 - Accueil : https://wandrillefm.github.io/beau-service/
+- Par style : https://wandrillefm.github.io/beau-service/styles/
 - Guides : https://wandrillefm.github.io/beau-service/guides/
 - Méthode : https://wandrillefm.github.io/beau-service/methode/
 - Affiliation : https://wandrillefm.github.io/beau-service/affiliation/

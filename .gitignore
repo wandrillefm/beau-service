@@ -1,0 +1,7 @@
+awin_url.txt
+public/
+data/
+__pycache__/
+*.csv
+*.gz
+!demo/*.csv
